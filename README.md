@@ -18,4 +18,6 @@ folder of the captures, `ROOT` the working folder, `HOME` a user folder. It will
 `le_generator_sae.py` imports `le_microscope.py` of the study's working repository; it is not here.
 
 Not here: the images, the marks, the tables of results, the captures (157 GB), the scripts of the census and of the first counts
-at the neurons' own spots. No licence has been chosen.
+at the neurons' own spots.
+
+Licence: MIT (`LICENSE`), for the code only.
