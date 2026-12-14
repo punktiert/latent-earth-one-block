@@ -7,6 +7,9 @@ answer where a building element is drawn in an image. The images are the public 
 Paper: Daniel Koehler, *A Neuron Is Not a Feature, and a Feature Has No Edge: Building Elements in One Block of FLUX.2*,
 preprint, 2026 (link to follow).
 
+Data: Daniel Koehler, *Latent Earth Microscope: Neurons and Features of Architecture in FLUX.2* [Data set], Hugging Face, 2026,
+[doi:10.57967/hf/12446](https://doi.org/10.57967/hf/12446).
+
 The code is as it was run, with the paths of the machines replaced: `//DATA` is the
 folder of the captures, `ROOT` the working folder, `HOME` a user folder. It will not run as it stands without the captures.
 
